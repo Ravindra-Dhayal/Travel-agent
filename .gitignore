@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtualenv
+venv/
+env/
+
+# Local env and secrets
+.env
+google_creds.json
+credentials.json
+token.pickle
+token.json
+trips.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
