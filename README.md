@@ -25,7 +25,7 @@
   View all your saved trips in a beautiful web dashboard (`localhost:5000`).
 
 ---
-![Mermaid Chart](Editor\ _\ Mermaid\ Chart-2025-07-01-060423.png)
+![image_alt](https://raw.githubusercontent.com/Ravindra-Dhayal/Travel-agent/refs/heads/main/Editor%20_%20Mermaid%20Chart-2025-07-01-060423.png))
 
 
 ## 🛠️ Technologies Used
